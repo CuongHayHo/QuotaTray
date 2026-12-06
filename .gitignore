@@ -1,4 +1,51 @@
+# Build output
 bin/
 obj/
+dist/
+publish/
+artifacts/
+*.exe
+*.pdb
+
+# IDE and editor state
 .vs/
+.vscode/
+.idea/
 *.user
+*.suo
+*.userprefs
+*.DotSettings.user
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+
+# Test and coverage output
+TestResults/
+coverage*/
+*.coverage
+
+# Logs and local app data (settings, error logs copied for debugging)
+*.log
+settings.json
+
+# Secrets and local environment
+.env
+.env.*
+*.pfx
+*.snk
+credentials*.json
+secrets*.json
+appsettings.*.local.json
+
+# AI tool and scratch files
+.claude/
+neon/
+*.bak
+*.tmp
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
